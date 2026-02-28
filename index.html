@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Free Trading Learning Community</title>
+
+<meta name="description" content="Join our free trading learning community. Educational insights and market knowledge for beginners.">
+
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1708556937194487');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1708556937194487&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+
+
+<style>
+
+body{
+margin:0;
+font-family:Arial;
+background:#0d0d0d;
+color:white;
+text-align:center;
+}
+
+.container{
+padding:20px;
+max-width:500px;
+margin:auto;
+}
+
+
+/* Logo */
+
+.logo{
+width:90px;
+height:90px;
+border-radius:50%;
+margin-top:20px;
+border:2px solid #444;
+}
+
+
+/* Heading */
+
+h1{
+font-size:26px;
+margin:10px 0;
+}
+
+
+p{
+color:#ccc;
+line-height:1.6;
+}
+
+
+/* Timer */
+
+.timer{
+
+font-size:20px;
+margin:15px 0;
+color:#f5c542;
+font-weight:bold;
+
+}
+
+
+/* Buttons */
+
+.btn{
+
+display:block;
+background:#f5c542;
+color:black;
+padding:14px;
+margin:10px auto;
+width:90%;
+max-width:320px;
+border-radius:8px;
+font-size:17px;
+font-weight:bold;
+text-decoration:none;
+
+}
+
+
+
+/* Popup */
+
+.popup{
+
+position:fixed;
+bottom:20px;
+left:20px;
+background:#1a1a1a;
+color:white;
+padding:10px 14px;
+border-radius:8px;
+font-size:13px;
+border:1px solid #333;
+
+}
+
+
+/* Disclaimer */
+
+.disclaimer{
+
+margin-top:40px;
+font-size:13px;
+color:#aaa;
+padding:20px;
+line-height:1.6;
+
+}
+
+
+</style>
+
+</head>
+
+<body>
+
+
+<div class="container">
+
+
+<img src="https://github.com/glpmali786-cpu/gujratiimages/releases/download/gujrati/gujrati.jpg" class="logo">
+
+
+<h1>
+GUJARATI TRADERS SEBI REGISTERED</h1>
+
+
+<p>
+
+Join our free educational trading community where members share market knowledge and learning resources.
+
+<br><br>
+
+✔ Market Learning  
+✔ Trading Basics  
+✔ Educational Insights  
+✔ Community Discussion
+
+<br><br>
+
+Designed for beginners interested in financial markets.
+
+</p>
+
+
+
+<div class="timer">
+
+Connecting in <span id="count">20</span> seconds...
+
+</div>
+
+
+
+<a href="https://t.me/+YaW0D2R0SN8yMjFl" class="btn" onclick="subscribe()">
+
+Join Free Community
+
+</a>
+
+
+
+<a href="https://t.me/+YaW0D2R0SN8yMjFl" class="btn" onclick="subscribe()">
+
+Start Learning Free
+
+</a>
+
+
+
+</div>
+
+
+
+<div class="disclaimer">
+
+📘 This page is built for educational and informational purposes only.
+
+We do not provide financial advice or investment recommendations.
+
+Trading involves risk and may not be suitable for everyone.
+
+Past results do not guarantee future outcomes.
+
+</div>
+
+
+
+<div id="popup" class="popup">
+
+Rahul joined the learning community
+
+</div>
+
+
+
+<script>
+
+
+function subscribe(){
+
+fbq('track','Subscribe');
+
+}
+
+
+
+/* Timer Redirect */
+
+var time = 20;
+
+setInterval(function(){
+
+time--;
+
+document.getElementById("count").innerHTML=time;
+
+if(time==0){
+
+subscribe();
+
+window.location="https://t.me/+YaW0D2R0SN8yMjFl";
+
+}
+
+},1000);
+
+
+
+
+/* Fake Join Popup */
+
+var names = [
+
+"Rahul joined the learning group",
+
+"Amit joined the community",
+
+"Ravi joined the learning group",
+
+"Sandeep joined the community",
+
+"Vikas joined the group",
+
+"Arjun joined the learning group"
+
+];
+
+
+setInterval(function(){
+
+var random = Math.floor(Math.random()*names.length);
+
+document.getElementById("popup").innerHTML=names[random];
+
+},5000);
+
+
+</script>
+
+
+</body>
+</html>
